@@ -1,0 +1,156 @@
+# Magic Link App -- Player Guide
+
+Use the Court Bookings magic-link to see the courts, keep them for a game, and record who played.
+
+**Open the app:** the booking link is in the WhatsApp group description. Open it from there. It works on your phone.
+
+| I want to... | Do this |
+|---|---|
+| See the courts for a day | **Show Bookings** (section 1) |
+| Keep the courts because we will play | **Pause Auto-Cancel** (section 2) |
+| Record a game | **Day Update** (section 3) |
+| Understand a message | Read the messages table (section 5) |
+
+> [!IMPORTANT]
+> The app cancels our courts automatically **unless a player pauses it**. If you will play, make sure that someone pauses Auto-Cancel in time.
+
+---
+
+## 1. See and share the bookings
+
+1. Pick a date.
+2. Tap **Show Bookings**.
+3. Tap **Share on WhatsApp** or **Copy Text** to send the list to the group.
+
+Example:
+
+```text
+Tuesday, 8 December,
+Venue name:
+8:00 pm, Player1 C3
+8:40 pm, Player2 C3, Player3 C2
+
+1. ..
+2. ..
+3. ..
+4. .. <-- Pause Bot
+5. ..
+6. ..
+
+Scanning duties,
+Player1:
+Player2:
+Player3:
+
+❗@12pm recheck(more courts)
+```
+
+- `Player1 C3` means Court 3, booked on Player1's account.
+- Add your name to the numbered list in WhatsApp if you will play.
+- **The 4th player on the list must pause Auto-Cancel.**
+- Check the bookings again after 12pm. The app can find more courts on the day.
+
+---
+
+## 2. Keep the courts
+
+1. Tap **⏸️ Pause Auto-Cancel**.
+2. Check that the app shows `Auto-cancel is paused now`. The courts are now safe.
+
+If the game is off, tap **▶️ Resume Auto-Cancel**. The courts are then cancelled at the next cancel time.
+
+### Cancel and reset times (UK winter time)
+
+| Day | Cancels that day's courts at | Resets at | To keep the courts, pause between |
+|---|---|---|---|
+| Monday | 1pm | 3am | Monday 3am and 1pm |
+| Tuesday | 1pm | 3am | Tuesday 3am and 1pm |
+| Wednesday | 1pm | 3am | Wednesday 3am and 1pm |
+| Thursday | 1pm | 3am | Thursday 3am and 1pm |
+| Friday | 1pm | 3am | Friday 3am and 1pm |
+| Saturday | 1am | 3am | **Friday** 2pm and 11:30pm (see "Weekend games" below) |
+| Sunday | 1am | 3am | **Saturday** 2pm and 11:30pm (see "Weekend games" below) |
+
+> [!WARNING]
+> **A pause does not stay on.** At 3am every day, the app goes back to Auto-Cancel mode, even if a player paused it. You must pause again for each game.
+
+> [!WARNING]
+> **⚠️ Daylight saving changes these times.** The table shows winter times. When the clocks change (last Sunday of March and October), the times can move by 1 hour. For example, the reset can be at 4am instead of 3am. Around these dates, pause at least 1 hour inside the times in the table. If you are not sure, ask `@admin`.
+
+**Example:** you pause on Monday at 9pm for Tuesday's game. At 3am the pause ends, and at 1pm on Tuesday the courts are cancelled. Pause on Tuesday morning instead.
+
+### Weekend games: pause the day before
+
+On Saturday and Sunday, the courts are cancelled at 1am, while most people are asleep. Pause the day before:
+
+| Game day | Best time to pause |
+|---|---|
+| Saturday | **Friday**, 2pm to 11:30pm |
+| Sunday | **Saturday**, 2pm to 11:30pm |
+
+The cancellation runs at 1am, so any time before 1am also works, if you are still awake. After 1am is too late.
+
+**If Auto-Cancel is already paused:** a pause stays on until 3am the next day. A pause for Friday's game also keeps Saturday's courts, and a pause on Saturday also keeps Sunday's courts. If nobody needs the next day's courts, tap **▶️ Resume Auto-Cancel** between 2pm and 11:30pm.
+
+---
+
+## 3. After the game
+
+Record every game on the same day. If you forget, the app blocks **Show Bookings** and **Pause Auto-Cancel** from the next day.
+
+1. Tap **Day Update** to open it.
+2. Pick the date of the game.
+3. Under **SHUTTLES**, enter how many shuttles each player gave. The app ticks these players for you.
+4. Under **PLAYED**, tick everyone else who played.
+5. Check the **Shuttles used** total.
+6. Tap **Save**. The app shows `✅ Saved`.
+
+Check the numbers carefully. You can correct them until midnight on the day of the game. After that, a saved game is locked.
+
+You can record a missed game for a few days only (normally 5).
+
+---
+
+## 4. Shuttle stock
+
+Open **Day Update**. The top shows how many tubes are left, when they run out, and when to reorder.
+
+Tap **➤ see details** to see the stock that each player has.
+
+> [!IMPORTANT]
+> **Always record the shuttles on the same day, or the next day at the latest.** Do not go to play until this is done. If you ignore the app's warning, you can arrive at the venue and find all the courts cancelled.
+
+---
+
+## 5. Messages and what to do
+
+| Message | Meaning | What to do |
+|---|---|---|
+| `⚠️ Update first` | A recent game is not recorded | Fill in **Day Update** for the dates shown. Then tap **Show Bookings** again. |
+| `⚠️ Not paused.❌` | The pause did **not** work, because a recent game is not recorded | Fill in **Day Update** for the dates shown. Then **pause again** before the cancel time. |
+| `❌ Could not pause. Try again.` | Connection problem | Tap **Pause Auto-Cancel** again. |
+| `No entries found for this date.` | We have no courts that day | Check the date. |
+| `Enter shuttle count` | The shuttle total is 0 | Enter the shuttles used. |
+| `Tick who played` | No player is ticked | Tick the players. |
+| `Shuttles only count for players who played` | A player has shuttles but no tick | Tick the player, or clear the number. |
+| `🔒 Locked` | The game is already recorded | If it is wrong, ask `@admin`. |
+| `🔒 Too old to enter` | The time limit to record the game has passed | Ask `@admin`. |
+| `⚠️ No entry for this date` | The date is not set up | Ask `@admin`. |
+
+Do not use the courts while the app shows `⚠️ Update first` or `⚠️ Not paused.❌`.
+
+---
+
+## 6. Need help?
+
+Write `@admin` in the WhatsApp group if:
+
+- The app asks you to record a game, but nobody played that day.
+- You must correct a locked game.
+- A message does not go away.
+
+The **🔒 Human Bookings** button is for the admin only.
+
+**Did not play, but you see a warning such as `⚠️ Update first`?** Ask `@admin` to mark that date as "Not Played". That's it.
+
+**Don't panic or get excited if something does not work as you expect.** It may not be a bug. You may only need to learn how operate it. Read this guide again, then ask `@admin` silently.
