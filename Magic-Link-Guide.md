@@ -61,6 +61,10 @@ If the game is off, tap **▶️ Resume Auto-Cancel**. The courts are then cance
 
 ### Cancel and reset times (UK winter time)
 
+> [!NOTE]
+> **Plan your game on the day.** The reset is early in the morning, so that most of the work happens on the game day: add your name to the list, pause Auto-Cancel, and post a message such as `Bot Paused` in the WhatsApp group. Other players then see that the game is on today and can join.
+> For weekend games: the day before, that's for member's convinience to allow them a pleasant sleep.
+
 | Day | Cancels that day's courts at | Resets at | To keep the courts, pause between |
 |---|---|---|---|
 | Monday | 1pm | 3am | Monday 3am and 1pm |
@@ -154,3 +158,7 @@ The **🔒 Human Bookings** button is for the admin only.
 **Did not play, but you see a warning such as `⚠️ Update first`?** Ask `@admin` to mark that date as "Not Played". That's it.
 
 **Don't panic or get excited if something does not work as you expect.** It may not be a bug. You may only need to learn how operate it. Read this guide again, then ask `@admin` silently.
+
+---
+
+Automation powered by [Zerocode-TDD](https://zerocode-tdd.tddfy.com/) open source.
