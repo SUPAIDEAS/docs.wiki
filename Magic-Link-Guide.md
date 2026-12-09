@@ -5,8 +5,8 @@ Use the Court Bookings magic-link to see the courts, keep them for a game, and r
 **Open the app:** the booking link is in the WhatsApp group description. Open it from there. It works on your phone.
 
 **Have a question?** 
-- 💬[Chat with this guide in ChatGPT](https://chatgpt.com/share/6b192ace-ff68-83eb-9b5f-821b2c25c4d4) - No login needed.
 - 💬[Chat with this guide in Claude](https://claude.ai/artifact/A1nt8TBQ9FijaEWCZFWwmv) - Requires login.
+- 💬[Chat with this guide in ChatGPT](https://chatgpt.com/share/6b192ace-ff68-83eb-9b5f-821b2c25c4d4) - No login needed. But login gives you better results.
 
 > [!IMPORTANT]
 > Always verify Chat response against the source(this page).
