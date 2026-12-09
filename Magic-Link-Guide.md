@@ -8,6 +8,9 @@ Use the Court Bookings magic-link to see the courts, keep them for a game, and r
 - 💬[Chat with this guide in ChatGPT](https://chatgpt.com/share/6b192ace-ff68-83eb-9b5f-821b2c25c4d4) - No login needed.
 - 💬[Chat with this guide in Claude](https://claude.ai/artifact/A1nt8TBQ9FijaEWCZFWwmv) - Requires login.
 
+> [!IMPORTANT]
+> Always verify Chat response against the source(this page).
+
 
 | I want to... | Do this |
 |---|---|
@@ -68,34 +71,38 @@ If the game is off, tap **▶️ Resume Auto-Cancel**. The courts are then cance
 
 > [!NOTE]
 > **Plan your game on the day.** The reset is early in the morning, so that most of the work happens on the game day: add your name to the list, pause Auto-Cancel, and post a message such as `Bot Paused` in the WhatsApp group. Other players then see that the game is on today and can join.
-> For weekend games: the day before, that's for member's convinience to allow them a pleasant sleep.
+> For weekend games: the day before, that's for members' convenience to allow them a pleasant sleep.
+
+**Day names:** in the group, `Satday` means Saturday and `Wedday` means Wednesday.
+
+**Weekdays (Monday to Friday):**
 
 | Day | Cancels that day's courts at | Resets at | To keep the courts, pause between |
 |---|---|---|---|
 | Monday | 1pm | 3am | Monday 3am and 1pm |
 | Tuesday | 1pm | 3am | Tuesday 3am and 1pm |
-| Wednesday | 1pm | 3am | Wednesday 3am and 1pm |
+| Wednesday (Wedday) | 1pm | 3am | Wednesday 3am and 1pm |
 | Thursday | 1pm | 3am | Thursday 3am and 1pm |
 | Friday | 1pm | 3am | Friday 3am and 1pm |
-| Saturday | 1am | 3am | **Friday** 2pm and 11:30pm (see "Weekend games" below) |
-| Sunday | 1am | 3am | **Saturday** 2pm and 11:30pm (see "Weekend games" below) |
+
+For Saturday and Sunday, see "Weekend games" below.
 
 > [!WARNING]
 > **A pause does not stay on.** At 3am every day, the app goes back to Auto-Cancel mode, even if a player paused it. You must pause again for each game.
 
 > [!WARNING]
-> **⚠️ Daylight saving changes these times.** The table shows winter times. When the clocks change (last Sunday of March and October), the times can move by 1 hour. For example, the reset can be at 4am instead of 3am. Around these dates, pause at least 1 hour inside the times in the table. If you are not sure, ask `@admin`.
+> **⚠️ Daylight saving changes these times.** The tables show winter times. When the clocks change (last Sunday of March and October), the times can move by 1 hour. For example, the reset can be at 4am instead of 3am. Around these dates, pause at least 1 hour inside the times in the tables. If you are not sure, ask `@admin`.
 
 **Example:** you pause on Monday at 9pm for Tuesday's game. At 3am the pause ends, and at 1pm on Tuesday the courts are cancelled. Pause on Tuesday morning instead.
 
 ### Weekend games: pause the day before
 
-On Saturday and Sunday, the courts are cancelled at 1am, while most people are asleep. Pause the day before:
+On Saturday (Satday) and Sunday, members usually play in the morning, and the courts are cancelled at 1am, while most people are asleep. **Make sure that someone pauses Auto-Cancel the day before.**
 
-| Game day | Best time to pause |
-|---|---|
-| Saturday | **Friday**, 2pm to 11:30pm |
-| Sunday | **Saturday**, 2pm to 11:30pm |
+| Game day | Courts are cancelled at | Pause between | Pause ends (reset) at |
+|---|---|---|---|
+| Saturday (Satday) | **Saturday 1am** (the night between Friday and Saturday) | **Friday** 2pm and 11:30pm | Saturday 3am |
+| Sunday | **Sunday 1am** (the night between Saturday and Sunday) | **Saturday** 2pm and 11:30pm | Sunday 3am |
 
 The cancellation runs at 1am, so any time before 1am also works, if you are still awake. After 1am is too late.
 
