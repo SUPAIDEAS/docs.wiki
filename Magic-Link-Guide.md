@@ -174,6 +174,15 @@ The **🔒 Human Bookings** button is for the admin only.
 
 **Don't panic or get excited if something does not work as you expect.** It may not be a bug. You may only need to learn how operate it. Read this guide again, then ask `@admin` silently.
 
+## 7. Want a change or a new feature?
+
+Write `@BA` in the WhatsApp group. The BA helps you refine the request. Be ready to say:
+
+- **What** you want to change or add.
+- **How often** it will be used.
+- **How many** players will use it.
+- **How it helps** most members.
+
 ---
 
 Automation powered by [Zerocode-TDD](https://zerocode-tdd.tddfy.com/)
