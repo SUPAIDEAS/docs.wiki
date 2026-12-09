@@ -5,7 +5,7 @@ Use the Court Bookings magic-link to see the courts, keep them for a game, and r
 **Open the app:** the booking link is in the WhatsApp group description. Open it from there. It works on your phone.
 
 **Have a question?** 
-- <img src="https://claude.ai/favicon.ico" width="16" alt="Claude"> [Chat with this guide in Claude](https://claude.ai/artifact/A1nt8TBQ9FijaEWCZFWwmv) - Requires login.
+- <img src="https://www.google.com/s2/favicons?domain=grok.com&sz=32" width="16" alt="Grok"> [Chat with this guide in Grok](https://grok.com/c/e61e5043-336d-48b8-8b4d-16a9045c6f40) - Requires login.
 - <img src="https://www.google.com/s2/favicons?domain=chatgpt.com&sz=32" width="16" alt="ChatGPT"> [Chat with this guide in ChatGPT](https://chatgpt.com/share/6b192ace-ff68-83eb-9b5f-821b2c25c4d4) - No login needed. But login gives you better results.
 
 
@@ -107,9 +107,11 @@ On Saturday (Satday) and Sunday, members usually play in the morning, and the co
 
 The cancellation runs at 1am, so any time before 1am also works, if you are still awake. After 1am is too late.
 
-**If Auto-Cancel is already paused:** a pause stays on until 3am the next day. A pause for Friday's game also keeps Saturday's courts, and a pause on Saturday also keeps Sunday's courts. If nobody needs the next day's courts, tap **▶️ Resume Auto-Cancel** between 2pm and 11:30pm.
+**If Auto-Cancel is already paused:** a pause stays on until 3am the next day. A pause for Friday's game also keeps Saturday's courts, and a pause on Saturday also keeps Sunday's courts. 
+If you need the courts, you do not have to do anything: leave the pause on. If nobody needs the next day's courts, tap **▶️ Resume Auto-Cancel** between 2pm and 11:30pm.
 
----
+**If Auto-Cancel is paused on Friday before 1pm:** Then it will keep Friday's courts, as well as Satday's courts, because the reset happens at 3am on Satday(goes into auto-cancel mode).
+
 
 ## 3. After the game
 
