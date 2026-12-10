@@ -112,7 +112,7 @@ For Saturday and Sunday, see "Weekend games" below.
 > **A pause does not stay on.** At 3am every day, the app goes back to Auto-Cancel mode, even if a player paused it. You must pause again for each game.
 
 > [!WARNING]
-> **⚠️ Daylight saving changes these times.** The tables show winter times. When the clocks change (last Sunday of March and October), the times can move by 1 hour. For example, the reset can be at 4am instead of 3am. Around these dates, pause at least 1 hour inside the times in the tables. If you are not sure, ask `@admin`.
+> **⚠️ Daylight saving changes these times.** The tables show winter times. When the clocks change (last Sunday of March and October), the times can move by 1 hour. For example, the reset can be at 4am instead of 3am. Around these dates, pause at least 1 hour inside the times in the tables. If you are not sure, please reach out to your fellow members first in the WAppGroup, before reaching `@admin`.
 
 **Example:** you pause on Monday at 9pm for Tuesday's game. At 3am the pause ends, and at 1pm on Tuesday the courts are cancelled. Pause on Tuesday morning instead.
 
@@ -190,17 +190,19 @@ Do not use the courts while the app shows `⚠️ Update first` or `⚠️ Not p
 
 ## 6. Need help?
 
-Write `@admin` in the WhatsApp group if:
+Most answers are already in this guide. Please try these steps in order:
 
-- The app asks you to record a game, but nobody played that day.
-- You must correct a locked game.
-- A message does not go away.
+1. **Read this page again.** Use the Contents list at the top, or ask the Grok or ChatGPT chat.
+2. **Reach out to your fellow members** in the WhatsApp group. Someone has probably seen the same thing before.
+3. **Then ask the author** (`@admin`), if you still do not have an answer.
 
-The **🔒 Human Bookings** button is for the admin only.
+If something does not work as you expect, please don't worry, don't panic or get excited. It may not be a bug. Often it is only a step that is new to you. You may only need to learn how operate it.
 
-**Did not play, but you see a warning such as `⚠️ Update first`?** Ask `@admin` to mark that date as "Not Played". That's it.
+**Only the author can do these**, so for these please ask `@admin` directly:
 
-**Don't panic or get excited if something does not work as you expect.** It may not be a bug. You may only need to learn how operate it. Read this guide again, then ask `@admin` silently.
+- Mark a date as "Not Played", when the app asks you to record a game (or shows `⚠️ Update first`) but nobody played that day.
+- Correct a locked game.
+- Remove a message that does not go away.
 
 [↑ Go Home](#magic-link-app----player-guide)
 
