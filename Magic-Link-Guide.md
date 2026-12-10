@@ -28,6 +28,21 @@ Use the Court Bookings magic-link to see the courts, keep them for a game, and r
 
 ---
 
+**Contents**
+
+1. [See and share the bookings](#1-see-and-share-the-bookings)
+2. [Keep the courts](#2-keep-the-courts)
+   - [Cancel and reset times (UK winter time)](#cancel-and-reset-times-uk-winter-time)
+   - [Weekend games: pause the day before](#weekend-games-pause-the-day-before)
+3. [After the game](#3-after-the-game)
+4. [Shuttle stock](#4-shuttle-stock)
+5. [Messages and what to do](#5-messages-and-what-to-do)
+6. [Need help?](#6-need-help)
+7. [Want a change or a new feature?](#7-want-a-change-or-a-new-feature)
+8. [Features Coming Soon](#8-features-coming-soon)
+
+---
+
 ## 1. See and share the bookings
 
 1. Pick a date.
@@ -61,6 +76,8 @@ Player3:
 - Add your name to the numbered list in WhatsApp if you will play.
 - **The 4th player on the list must pause Auto-Cancel.**
 - Check the bookings again after 12pm. The app can find more courts on the day.
+
+[↑ Go Home](#magic-link-app----player-guide)
 
 ---
 
@@ -115,6 +132,8 @@ If you need the courts, you do not have to do anything: leave the pause on. If n
 
 **If Auto-Cancel is paused on Friday before 1pm:** Then it will keep Friday's courts, as well as Satday's courts, because the reset happens at 3am on Satday(goes into auto-cancel mode).
 
+[↑ Go Home](#magic-link-app----player-guide)
+
 
 ## 3. After the game
 
@@ -131,6 +150,8 @@ Check the numbers carefully. You can correct them until midnight on the day of t
 
 You can record a missed game for a few days only (normally 5).
 
+[↑ Go Home](#magic-link-app----player-guide)
+
 ---
 
 ## 4. Shuttle stock
@@ -141,6 +162,8 @@ Tap **➤ see details** to see the stock that each player has.
 
 > [!IMPORTANT]
 > **Always record the shuttles on the same day, or the next day at the latest.** Do not go to play until this is done. If you ignore the app's warning, you can arrive at the venue and find all the courts cancelled.
+
+[↑ Go Home](#magic-link-app----player-guide)
 
 ---
 
@@ -161,6 +184,8 @@ Tap **➤ see details** to see the stock that each player has.
 
 Do not use the courts while the app shows `⚠️ Update first` or `⚠️ Not paused.❌`.
 
+[↑ Go Home](#magic-link-app----player-guide)
+
 ---
 
 ## 6. Need help?
@@ -177,6 +202,8 @@ The **🔒 Human Bookings** button is for the admin only.
 
 **Don't panic or get excited if something does not work as you expect.** It may not be a bug. You may only need to learn how operate it. Read this guide again, then ask `@admin` silently.
 
+[↑ Go Home](#magic-link-app----player-guide)
+
 ## 7. Want a change or a new feature?
 
 Write `@BA` in the WhatsApp group. The BA helps you refine the request. Be ready to say:
@@ -186,6 +213,8 @@ Write `@BA` in the WhatsApp group. The BA helps you refine the request. Be ready
 - **How many** players will use it.
 - **How it helps** most members.
 
+[↑ Go Home](#magic-link-app----player-guide)
+
 ## 8. Features Coming Soon
 
 | ID | Feature                                                                                    | Benefit                                                                                                                                                                      |
@@ -194,6 +223,8 @@ Write `@BA` in the WhatsApp group. The BA helps you refine the request. Be ready
 | T2 | A **Share** button after you pause Auto-Cancel.                                            | The group knows at once that the courts are kept, so nobody pauses twice or worries.                                                                                         |
 | T3 | Resume Auto-Cancel at any time, whether or not a cancellation run succeeded.               | A pause keeps the courts for one cancellation run only. After each run, Auto-Cancel goes back on, so a forgotten pause cannot keep courts that nobody needs on the next day. |
 | T4 | Pause and Resume need your own member PIN, and the app records who did it.                 | Only members can change Auto-Cancel. Write operations shd be named, not anonymous                                                                                            |
+
+[↑ Go Home](#magic-link-app----player-guide)
 
 ---
 
