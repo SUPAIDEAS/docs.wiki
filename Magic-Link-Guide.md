@@ -5,12 +5,11 @@ Use the Court Bookings magic-link to see the courts, keep them for a game, and r
 **Open the app:** the booking link is in the WhatsApp group description. Open it from there. It works on your phone.
 
 **Have a question?** 
-- <img src="https://www.google.com/s2/favicons?domain=grok.com&sz=32" width="16" alt="Grok"> [Chat with this guide in Grok](https://grok.com/c/e61e5043-336d-48b8-8b4d-16a9045c6f40) - Requires login.
 - <img src="https://www.google.com/s2/favicons?domain=chatgpt.com&sz=32" width="16" alt="ChatGPT"> [Chat with this guide in ChatGPT](https://chatgpt.com/share/6b192ace-ff68-83eb-9b5f-821b2c25c4d4) - No login needed. But login gives you better results.
-
+- <img src="https://www.google.com/s2/favicons?domain=grok.com&sz=32" width="16" alt="Grok"> [Chat with this guide in Grok](https://grok.com/c/e61e5043-336d-48b8-8b4d-16a9045c6f40) - Requires login.
 
 > [!IMPORTANT]
-> Always verify Chat response against the source(this page).
+> LLM does mistakes. If using Chat, always verify the response against the source(this page).
 
 
 | I want to... | Do this |
@@ -19,9 +18,13 @@ Use the Court Bookings magic-link to see the courts, keep them for a game, and r
 | Keep the courts because we will play | **Pause Auto-Cancel** (section 2) |
 | Record a game | **Day Update** (section 3) |
 | Understand a message | Read the messages table (section 5) |
+| Ask for a change or a new feature | Write `@BA` in the WhatsApp group (section 7) |
 
 > [!IMPORTANT]
 > The app cancels our courts automatically **unless a player pauses it**. If you will play, make sure that someone pauses Auto-Cancel in time.
+
+> [!IMPORTANT]
+> If Auto-Cancel is already paused, and you want it paused, then leave it on. It does not matter which member paused it. But every pause ends at the 3am reset i.e. back to Cancel mode.
 
 ---
 
@@ -183,6 +186,15 @@ Write `@BA` in the WhatsApp group. The BA helps you refine the request. Be ready
 - **How many** players will use it.
 - **How it helps** most members.
 
+## 8. Features Coming Soon
+
+| ID | Feature                                                                                    | Benefit                                                                                                                                                                      |
+|---|--------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| T1 | A **Share** button after **Day Update**, with the date, the players and the shuttle count. | Members see the game record in the group, without opening the app.                                                                                                           |
+| T2 | A **Share** button after you pause Auto-Cancel.                                            | The group knows at once that the courts are kept, so nobody pauses twice or worries.                                                                                         |
+| T3 | Resume Auto-Cancel at any time, whether or not a cancellation run succeeded.               | A pause keeps the courts for one cancellation run only. After each run, Auto-Cancel goes back on, so a forgotten pause cannot keep courts that nobody needs on the next day. |
+| T4 | Pause and Resume need your own member PIN, and the app records who did it.                 | Only members can change Auto-Cancel. Write operations shd be named, not anonymous                                                                                            |
+
 ---
 
-Automation powered by [Zerocode-TDD](https://zerocode-tdd.tddfy.com/)
+Automation powered by open source [Zerocode-TDD](https://zerocode-tdd.tddfy.com/), [Google Guice](https://github.com/google/guice) and [Jackson](https://github.com/fasterxml/jackson#what-is-jackson)
