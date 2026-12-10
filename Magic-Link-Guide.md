@@ -6,7 +6,6 @@ Use the Court Bookings magic-link to see the courts, keep them for a game, and r
 
 **Have a question?** 
 - <img src="https://www.google.com/s2/favicons?domain=chatgpt.com&sz=32" width="16" alt="ChatGPT"> [Chat with this guide in ChatGPT](https://chatgpt.com/share/6b192ace-ff68-83eb-9b5f-821b2c25c4d4) - No login needed. But login gives you better results.
-- <img src="https://www.google.com/s2/favicons?domain=grok.com&sz=32" width="16" alt="Grok"> [Chat with this guide in Grok](https://grok.com/c/e61e5043-336d-48b8-8b4d-16a9045c6f40) - Requires login.
 
 > [!IMPORTANT]
 > LLM does mistakes. If using Chat, always verify the response against the source(this page).
