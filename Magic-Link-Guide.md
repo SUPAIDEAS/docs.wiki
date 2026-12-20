@@ -224,6 +224,7 @@ Write `@BA` in the WhatsApp group. The BA helps you refine the request. Be ready
 | T2 | A **Share** button after you pause Auto-Cancel.                                            | The group knows at once that the courts are kept, so nobody pauses twice or worries.                                                                                         |
 | T3 | Resume Auto-Cancel at any time, whether or not a cancellation run succeeded.               | A pause keeps the courts for one cancellation run only. After each run, Auto-Cancel goes back on, so a forgotten pause cannot keep courts that nobody needs on the next day. |
 | T4 | Pause and Resume need your own member PIN, and the app records who did it.                 | Only members can change Auto-Cancel. Write operations shd be named, not anonymous                                                                                            |
+| T5 | **Guest player**                                                                           | A person can skip a session he has enrolled for, but shares the shuttle cost. Also a person can bring another guest player with him (with member's consent) and shares the shuttle cost. |
 
 [↑ Go Home](#magic-link-app----player-guide)
 
